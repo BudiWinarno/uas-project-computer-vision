@@ -203,6 +203,3 @@ NIM: 251012000022
 
 Project UAS Advance Computer Vision
 
----
-
-*Project ini dibuat untuk keperluan akademik dan pembelajaran dalam bidang Computer Vision, khususnya deteksi anomali pada citra cacat permukaan baja.*
